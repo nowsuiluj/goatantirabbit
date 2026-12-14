@@ -1,0 +1,80 @@
+body {
+	font-family:"Arial";
+	background-image: url('res/background.png');
+	/* background-image: url('tpose.jpg'); */
+	background-color: #222233;
+	/* background-repeat: repeat; */
+	background-size: large;
+	text-align: center;
+
+}
+
+.Heading {
+	font-size: 400%;
+	color: #F7489D;
+}
+.brainText{
+  background-color: #33221122;
+  font-size:large;
+  color: #F39AF7;
+}
+.brainTextL{
+  font-size:large;
+  color: #F39AF7;
+}
+.brainTextL:link{
+  color:#EF48F7;
+  text-decoration: none;
+}
+.brainTextL:visited{
+  color:#F39AF7;
+}
+.brainTextL:hover{
+  color:#F7489D;
+}
+.brainHeading{
+  	font-size: 400%;
+    color: #FFFFFF;
+}
+.brainHeading2{
+    font-size:large;
+
+}
+.TextNorm{
+	font-size: large;
+	color:#CCCCCCFF;
+	margin:auto;
+   text-align:center;
+	justify-content: center;
+   word-wrap: break-word;
+   width: 75%;
+   
+}
+ .row {
+  display: flex;
+  flex-wrap:nowrap;
+  flex: 50%;
+  padding: 0 4px;
+  justify-content: center;
+
+}
+
+
+/* Create two equal columns that sits next to each other */
+.column {
+  flex: 50%;
+  padding: 0 40px;
+}
+
+.column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  text-align: middle;
+  padding: 0 40px;
+}
+
+ .center {
+  display: block;
+  justify-content: center;
+  align-items: center;
+}
